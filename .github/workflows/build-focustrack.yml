@@ -19,6 +19,7 @@ jobs:
         run: |
           unzip -q FocusTrack-v0.1-source.zip
           python3 FocusTrack/prepare.py
+      - uses: android-actions/setup-android@v3
       - name: Install Android SDK
         run: sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
       - name: Build debug APK
